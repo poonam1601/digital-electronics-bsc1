@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Electronics course portal for B.Sc. I students.">
+  <title>Digital Electronics | B.Sc. I</title>
+  <style>
+    :root{--navy:#102a43;--blue:#1769aa;--cyan:#e8f4fb;--ink:#243b53;--muted:#627d98;--paper:#f5f8fc;--white:#fff;--line:#d9e2ec;--gold:#f0b429}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+    a{color:var(--blue)} .topbar{background:var(--navy);color:white;padding:12px 5%;display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:.92rem}
+    header{background:linear-gradient(120deg,#102a43,#1769aa);color:white;padding:62px 7% 58px}
+    header .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.8rem;color:#c9e6fa;font-weight:bold}
+    h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;margin:12px 0}
+    header p{max-width:720px;font-size:1.12rem;color:#e8f4fb}
+    .pill{display:inline-block;border:1px solid #a9d7f5;border-radius:30px;padding:5px 13px;margin:7px 7px 0 0;font-size:.86rem}
+    nav{position:sticky;top:0;background:white;z-index:5;box-shadow:0 2px 12px #102a4312;padding:0 5%;display:flex;gap:22px;overflow:auto;white-space:nowrap}
+    nav a{padding:15px 0;text-decoration:none;font-weight:bold;color:var(--navy);font-size:.92rem} nav a:hover{color:var(--blue)}
+    main{max-width:1120px;margin:34px auto;padding:0 22px} section{background:white;border:1px solid var(--line);border-radius:15px;padding:28px;margin:22px 0;box-shadow:0 5px 18px #102a4308}
+    h2{color:var(--navy);margin:0 0 15px;font-size:1.65rem} h3{color:var(--blue);margin-bottom:6px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    .tile{background:#f4f8fc;border:1px solid var(--line);padding:17px;border-radius:11px}
+    .tile strong{color:var(--navy);display:block;margin-bottom:5px}
+    .outcomes{padding-left:22px}.outcomes li{padding:5px 0}
+    table{width:100%;border-collapse:collapse;font-size:.94rem}th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#eaf3fa;color:var(--navy)}tr:last-child td{border-bottom:0}
+    .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+    .note{background:#fff8e6;border-left:4px solid var(--gold);padding:12px 15px;border-radius:7px;color:#5c4813}
+    .resource a{font-weight:bold;text-decoration:none}.resource a:hover{text-decoration:underline}
+    footer{background:var(--navy);color:#d9eaf7;text-align:center;padding:28px 18px;margin-top:45px}footer strong{color:white}
+    .small{font-size:.9rem;color:var(--muted)} .contact a{overflow-wrap:anywhere}
+    .lang-switch{display:flex;gap:8px;align-items:center}
+    .lang-switch button{border:1px solid #a9d7f5;background:transparent;color:white;border-radius:22px;padding:7px 13px;font-weight:bold;cursor:pointer}
+    .lang-switch button[aria-pressed="true"]{background:white;color:var(--navy)}
+    [hidden]{display:none!important}
+    @media(max-width:600px){header{padding:45px 6%}section{padding:20px 16px;margin:16px 0}main{padding:0 13px}th,td{padding:9px;font-size:.88rem}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><strong>Department of Electronics</strong><div class="lang-switch"><button id="englishBtn" type="button" aria-pressed="true">English</button><button id="marathiBtn" type="button" aria-pressed="false">मराठी</button></div></div>
+  <div id="englishContent">\n  <header>
+    <div class="eyebrow">B.Sc. First Year · Course Learning Portal</div>
+    <h1>Digital Electronics</h1>
+    <p>Understand how digital systems represent information, process logic and build the electronic circuits that power modern technology.</p>
+    <span class="pill">Concepts &amp; Fundamentals</span><span class="pill">Problem Solving</span><span class="pill">Practical Learning</span>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="#overview">Overview</a><a href="#outcomes">Outcomes</a><a href="#schedule">Weekly Schedule</a><a href="#resources">Resources</a><a href="#assessment">Assessment</a><a href="#contact">Contact</a>
+  </nav>
+  <main>
+    <section id="overview">
+      <h2>Course Overview</h2>
+      <p>Digital Electronics introduces the principles and building blocks of digital systems. Students learn binary number representation, logic gates, Boolean algebra and the design and operation of basic combinational and sequential circuits. The course develops a foundation for further study in microprocessors, microcontrollers, embedded systems and computer hardware.</p>
+      <div class="grid">
+        <div class="tile"><strong>Programme</strong>B.Sc. First Year</div>
+        <div class="tile"><strong>Subject</strong>Digital Electronics</div>
+        <div class="tile"><strong>Department</strong>Department of Electronics</div>
+        <div class="tile"><strong>Academic term</strong>Update with current semester / academic year</div>
+      </div>
+      <p class="small">Note: Add the approved course code, credits, teaching hours and semester details according to the current college syllabus.</p>
+    </section>
+
+    <section id="outcomes">
+      <h2>Course Outcomes</h2>
+      <p>After successful completion of the course, students should be able to:</p>
+      <ol class="outcomes">
+        <li><strong>CO1:</strong> Explain digital number systems, codes and conversions between number systems.</li>
+        <li><strong>CO2:</strong> Describe the operation and truth tables of basic and universal logic gates.</li>
+        <li><strong>CO3:</strong> Apply Boolean algebra and De Morgan's theorems to simplify logic expressions.</li>
+        <li><strong>CO4:</strong> Analyse and design basic combinational logic circuits.</li>
+        <li><strong>CO5:</strong> Explain the operation of latches, flip-flops and basic sequential circuits.</li>
+        <li><strong>CO6:</strong> Demonstrate digital logic concepts through problem solving and laboratory activities.</li>
+      </ol>
+    </section>
+
+    <section id="schedule">
+      <h2>Weekly Teaching Schedule</h2>
+      <p class="small">Illustrative 15-week plan. Adjust the sequence and pace to match the approved syllabus and available teaching weeks.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Week</th><th>Topics</th><th>Suggested learning activity</th></tr></thead>
+        <tbody>
+          <tr><td>1</td><td>Introduction to digital electronics; analog and digital signals</td><td>Identify digital systems in everyday life</td></tr>
+          <tr><td>2</td><td>Decimal, binary, octal and hexadecimal number systems</td><td>Number-system conversion exercises</td></tr>
+          <tr><td>3</td><td>Binary arithmetic; 1's and 2's complements</td><td>Practice arithmetic and subtraction</td></tr>
+          <tr><td>4</td><td>Binary codes: BCD, Gray code and ASCII</td><td>Code conversion worksheet</td></tr>
+          <tr><td>5</td><td>Logic gates: AND, OR, NOT, NAND, NOR, XOR and XNOR</td><td>Truth-table and gate-identification activity</td></tr>
+          <tr><td>6</td><td>Boolean algebra and Boolean laws</td><td>Simplify Boolean expressions</td></tr>
+          <tr><td>7</td><td>De Morgan's theorems; universal gates</td><td>Realise functions using NAND / NOR gates</td></tr>
+          <tr><td>8</td><td>Mid-course revision and formative assessment</td><td>Quiz and problem-solving session</td></tr>
+          <tr><td>9</td><td>Canonical forms; SOP and POS</td><td>Convert expressions and truth tables</td></tr>
+          <tr><td>10</td><td>Karnaugh maps and logic minimisation</td><td>2-, 3- and 4-variable K-map practice</td></tr>
+          <tr><td>11</td><td>Half adder, full adder and subtractor</td><td>Combinational circuit design</td></tr>
+          <tr><td>12</td><td>Multiplexers, demultiplexers, encoders and decoders</td><td>Block-diagram and application study</td></tr>
+          <tr><td>13</td><td>Sequential logic; latches and flip-flops</td><td>Study SR, JK, D and T flip-flops</td></tr>
+          <tr><td>14</td><td>Registers and counters</td><td>Timing diagrams and circuit analysis</td></tr>
+          <tr><td>15</td><td>Course revision, applications and assessment</td><td>Review, doubt-solving and practice test</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+
+    <section id="resources">
+      <h2>Learning Resources</h2>
+      <div class="grid">
+        <div class="tile resource"><strong>Lecture notes</strong><p>Upload unit-wise notes, presentations and classroom handouts to your college-approved storage.</p><a href="https://drive.google.com/" target="_blank" rel="noopener">Google Drive</a></div>
+        <div class="tile resource"><strong>Interactive learning</strong><p>Explore logic gates and digital circuit simulations.</p><a href="https://www.tinkercad.com/" target="_blank" rel="noopener">Tinkercad Circuits</a></div>
+        <div class="tile resource"><strong>Digital circuit simulator</strong><p>Practise building and testing logic circuits.</p><a href="https://circuitverse.org/" target="_blank" rel="noopener">CircuitVerse</a></div>
+        <div class="tile resource"><strong>Reference reading</strong><p>Use the library's prescribed textbook and reference material for detailed explanations and solved examples.</p><span class="small">Add prescribed textbook details here.</span></div>
+      </div>
+      <p class="note">Faculty: replace these general links with your unit-wise PDFs, videos, worksheets and institution-approved resources before sharing the website with students.</p>
+    </section>
+
+    <section id="assessment">
+      <h2>Assessment Plan</h2>
+      <p>Assessment may include continuous evaluation, practical / activity work and the end-semester examination. The following is a suggested framework, not an official marks distribution.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Assessment component</th><th>Suggested evidence</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td>Class tests / quizzes</td><td>Short tests, MCQs and concept checks</td><td>Check conceptual understanding</td></tr>
+          <tr><td>Assignments</td><td>Number conversions, Boolean simplification and circuit problems</td><td>Develop problem-solving skills</td></tr>
+          <tr><td>Practical / activity work</td><td>Logic-gate verification and circuit simulation</td><td>Connect theory with practice</td></tr>
+          <tr><td>Student participation</td><td>Worksheets, discussions and presentations</td><td>Encourage active learning</td></tr>
+          <tr><td>End-semester examination</td><td>As prescribed by the university / autonomous college</td><td>Evaluate overall achievement</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small">Enter the actual marks, weightage, passing criteria and examination pattern from the approved regulations.</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Information</h2>
+      <div class="grid">
+        <div class="tile"><strong>Department</strong>Department of Electronics<br>Vivekanand College, Kolhapur (Autonomous)</div>
+        <div class="tile"><strong>Course faculty</strong>[Enter faculty name and designation]</div>
+        <div class="tile"><strong>Email</strong><a href="mailto:[faculty-email]">[Enter official faculty email]</a></div>
+        <div class="tile"><strong>Office / consultation hours</strong>[Enter room number and consultation timings]</div>
+      </div>
+      <p class="small">Please use official institutional contact details. Replace all bracketed placeholders before publication.</p>
+    </section>
+  </main>
+  <footer><strong>Digital Electronics | B.Sc. I</strong><br>Department of Electronics · Vivekanand College, Kolhapur (Autonomous)<br><span class="small" style="color:#c9d9e8">Learning today, designing tomorrow.</span></footer>\n  </div>\n
+  <div id="marathiContent" lang="mr" hidden>
+    <header>
+      <div class="eyebrow">बी.एस्सी. प्रथम वर्ष · अभ्यासक्रम शिक्षण पोर्टल</div>
+      <h1>डिजिटल इलेक्ट्रॉनिक्स</h1>
+      <p>डिजिटल प्रणालींमध्ये माहितीचे प्रतिनिधित्व, लॉजिक प्रक्रिया आणि आधुनिक तंत्रज्ञानातील इलेक्ट्रॉनिक परिपथांची रचना व कार्यपद्धती समजून घ्या.</p>
+      <span class="pill">मूलभूत संकल्पना</span><span class="pill">समस्या निराकरण</span><span class="pill">प्रात्यक्षिक शिक्षण</span>
+    </header>
+    <nav aria-label="मुख्य नेव्हिगेशन">
+      <a href="#mr-overview">अभ्यासक्रम परिचय</a><a href="#mr-outcomes">अध्ययन निष्पत्ती</a><a href="#mr-schedule">साप्ताहिक आराखडा</a><a href="#mr-resources">अध्ययन साहित्य</a><a href="#mr-assessment">मूल्यमापन</a><a href="#mr-contact">संपर्क</a>
+    </nav>
+    <main>
+      <section id="mr-overview"><h2>अभ्यासक्रम परिचय</h2>
+        <p>डिजिटल इलेक्ट्रॉनिक्स या विषयात डिजिटल प्रणालींची मूलभूत तत्त्वे आणि घटकांचा अभ्यास केला जातो. विद्यार्थी बायनरी संख्या पद्धती, लॉजिक गेट्स, बूलियन बीजगणित तसेच कॉम्बिनेशनल आणि सिक्वेन्शियल परिपथांची रचना व कार्यपद्धती शिकतात. मायक्रोप्रोसेसर, मायक्रोकंट्रोलर, एम्बेडेड सिस्टीम आणि संगणक हार्डवेअर या विषयांसाठी हा अभ्यासक्रम पाया तयार करतो.</p>
+        <div class="grid"><div class="tile"><strong>अभ्यासक्रम</strong>बी.एस्सी. प्रथम वर्ष</div><div class="tile"><strong>विषय</strong>डिजिटल इलेक्ट्रॉनिक्स</div><div class="tile"><strong>विभाग</strong>इलेक्ट्रॉनिक्स विभाग</div><div class="tile"><strong>शैक्षणिक सत्र</strong>चालू शैक्षणिक वर्ष येथे लिहा</div></div>
+        <p class="small">मंजूर अभ्यासक्रमानुसार विषय संकेतांक, श्रेयांक, अध्यापन तास आणि सत्राची माहिती अद्ययावत करा.</p>
+      </section>
+      <section id="mr-outcomes"><h2>अध्ययन निष्पत्ती</h2><p>अभ्यासक्रम पूर्ण केल्यानंतर विद्यार्थी:</p>
+        <ol class="outcomes">
+          <li><strong>CO1:</strong> डिजिटल संख्या पद्धती आणि कोड स्पष्ट करतील व रूपांतरण करतील.</li>
+          <li><strong>CO2:</strong> मूलभूत व युनिव्हर्सल लॉजिक गेट्सची कार्यपद्धती आणि ट्रुथ टेबल स्पष्ट करतील.</li>
+          <li><strong>CO3:</strong> बूलियन बीजगणित व डी मॉर्गनचे सिद्धांत वापरून लॉजिक समीकरणे सोपी करतील.</li>
+          <li><strong>CO4:</strong> मूलभूत कॉम्बिनेशनल लॉजिक परिपथांचे विश्लेषण व अभिकल्पन करतील.</li>
+          <li><strong>CO5:</strong> लॅच, फ्लिप-फ्लॉप आणि सिक्वेन्शियल परिपथांची कार्यपद्धती स्पष्ट करतील.</li>
+          <li><strong>CO6:</strong> समस्या निराकरण व प्रयोगशाळेतील कृतींद्वारे डिजिटल लॉजिक संकल्पना प्रदर्शित करतील.</li>
+        </ol>
+      </section>
+      <section id="mr-schedule"><h2>साप्ताहिक अध्यापन आराखडा</h2><p class="small">हा १५ आठवड्यांचा नमुना आराखडा आहे. मंजूर अभ्यासक्रमानुसार बदल करा.</p>
+        <div class="table-wrap"><table><thead><tr><th>आठवडा</th><th>अभ्यासाचे घटक</th><th>अध्ययन कृती</th></tr></thead><tbody>
+          <tr><td>१</td><td>डिजिटल इलेक्ट्रॉनिक्सची ओळख; अॅनालॉग व डिजिटल सिग्नल</td><td>दैनंदिन जीवनातील डिजिटल प्रणाली ओळखणे</td></tr>
+          <tr><td>२</td><td>दशमान, बायनरी, ऑक्टल आणि हेक्साडेसिमल संख्या पद्धती</td><td>संख्या रूपांतरणाचा सराव</td></tr>
+          <tr><td>३</td><td>बायनरी अंकगणित; १ चा व २ चा पूरक</td><td>बेरीज व वजाबाकीचा सराव</td></tr>
+          <tr><td>४</td><td>BCD, ग्रे कोड आणि ASCII</td><td>कोड रूपांतरण कार्यपत्रिका</td></tr>
+          <tr><td>५</td><td>AND, OR, NOT, NAND, NOR, XOR आणि XNOR गेट्स</td><td>ट्रुथ टेबल व गेट ओळख</td></tr>
+          <tr><td>६</td><td>बूलियन बीजगणित आणि बूलियन नियम</td><td>बूलियन समीकरणांचे सुलभीकरण</td></tr>
+          <tr><td>७</td><td>डी मॉर्गनचे सिद्धांत; युनिव्हर्सल गेट्स</td><td>NAND / NOR वापरून लॉजिक फंक्शन तयार करणे</td></tr>
+          <tr><td>८</td><td>मध्य-सत्र पुनरावृत्ती व मूल्यमापन</td><td>प्रश्नमंजुषा व समस्या निराकरण</td></tr>
+          <tr><td>९</td><td>कॅनॉनिकल फॉर्म; SOP आणि POS</td><td>समीकरणे व ट्रुथ टेबल रूपांतरण</td></tr>
+          <tr><td>१०</td><td>कर्नॉ मॅप आणि लॉजिक मिनिमायझेशन</td><td>२, ३ व ४ व्हेरिएबल K-map सराव</td></tr>
+          <tr><td>११</td><td>हाफ अॅडर, फुल अॅडर आणि सब्ट्रॅक्टर</td><td>कॉम्बिनेशनल परिपथ अभिकल्पन</td></tr>
+          <tr><td>१२</td><td>मल्टिप्लेक्सर, डीमल्टिप्लेक्सर, एन्कोडर व डिकोडर</td><td>ब्लॉक डायग्राम व उपयोगांचा अभ्यास</td></tr>
+          <tr><td>१३</td><td>सिक्वेन्शियल लॉजिक; लॅच आणि फ्लिप-फ्लॉप</td><td>SR, JK, D आणि T फ्लिप-फ्लॉप</td></tr>
+          <tr><td>१४</td><td>रजिस्टर आणि काउंटर</td><td>टायमिंग डायग्राम व परिपथ विश्लेषण</td></tr>
+          <tr><td>१५</td><td>पुनरावृत्ती, उपयोग आणि मूल्यमापन</td><td>शंका निरसन व सराव परीक्षा</td></tr>
+        </tbody></table></div>
+      </section>
+      <section id="mr-resources"><h2>अध्ययन साहित्य</h2>
+        <div class="grid">
+          <div class="tile resource"><strong>व्याख्यान टिपणे</strong><p>घटकनिहाय टिपणे, सादरीकरणे व वर्गातील साहित्य अपलोड करा.</p><a href="https://drive.google.com/" target="_blank" rel="noopener">Google Drive</a></div>
+          <div class="tile resource"><strong>परस्परसंवादी अध्ययन</strong><p>लॉजिक गेट्स व डिजिटल परिपथांचे सिम्युलेशन करा.</p><a href="https://www.tinkercad.com/" target="_blank" rel="noopener">Tinkercad Circuits</a></div>
+          <div class="tile resource"><strong>डिजिटल परिपथ सिम्युलेटर</strong><p>लॉजिक परिपथ तयार करणे व तपासणे याचा सराव करा.</p><a href="https://circuitverse.org/" target="_blank" rel="noopener">CircuitVerse</a></div>
+          <div class="tile resource"><strong>संदर्भ वाचन</strong><p>महाविद्यालयाच्या ग्रंथालयातील निर्धारित पाठ्यपुस्तकांचा वापर करा.</p><span class="small">पाठ्यपुस्तकांची माहिती येथे जोडा.</span></div>
+        </div>
+        <p class="note">प्राध्यापकांसाठी: विद्यार्थ्यांना वेबसाइट देण्यापूर्वी घटकनिहाय PDF, व्हिडिओ, कार्यपत्रिका आणि मान्यताप्राप्त अध्ययन साहित्य जोडा.</p>
+      </section>
+      <section id="mr-assessment"><h2>मूल्यमापन आराखडा</h2><p>खालील आराखडा नमुना आहे; अधिकृत गुण-विभाजन नाही. प्रत्यक्ष मूल्यमापन मंजूर नियमांनुसार करावे.</p>
+        <div class="table-wrap"><table><thead><tr><th>मूल्यमापन घटक</th><th>सुचविलेले स्वरूप</th><th>उद्देश</th></tr></thead><tbody>
+          <tr><td>वर्ग चाचणी / प्रश्नमंजुषा</td><td>लघु चाचण्या, बहुपर्यायी प्रश्न</td><td>संकल्पनांचे आकलन तपासणे</td></tr>
+          <tr><td>स्वाध्याय</td><td>संख्या रूपांतरण, बूलियन सुलभीकरण, परिपथ समस्या</td><td>समस्या निराकरण कौशल्य</td></tr>
+          <tr><td>प्रात्यक्षिक / कृती</td><td>लॉजिक गेट पडताळणी व सिम्युलेशन</td><td>सिद्धांताचा प्रत्यक्ष उपयोग</td></tr>
+          <tr><td>विद्यार्थी सहभाग</td><td>कार्यपत्रिका, चर्चा व सादरीकरणे</td><td>सक्रिय अध्ययन</td></tr>
+          <tr><td>सत्रअखेरची परीक्षा</td><td>महाविद्यालय / विद्यापीठाच्या नियमानुसार</td><td>एकूण अध्ययन निष्पत्तीचे मूल्यमापन</td></tr>
+        </tbody></table></div>
+        <p class="small">मंजूर नियमांनुसार प्रत्यक्ष गुण, भारांकन आणि उत्तीर्ण निकष नमूद करा.</p>
+      </section>
+      <section id="mr-contact" class="contact"><h2>संपर्क माहिती</h2>
+        <div class="grid">
+          <div class="tile"><strong>विभाग</strong>इलेक्ट्रॉनिक्स विभाग<br>विवेकानंद महाविद्यालय, कोल्हापूर (स्वायत्त)</div>
+          <div class="tile"><strong>विषय शिक्षक</strong>[शिक्षकाचे नाव व पदनाम लिहा]</div>
+          <div class="tile"><strong>ई-मेल</strong><a href="mailto:[faculty-email]">[अधिकृत शिक्षक ई-मेल लिहा]</a></div>
+          <div class="tile"><strong>भेटीची वेळ</strong>[कार्यालय क्रमांक व भेटीची वेळ लिहा]</div>
+        </div><p class="small">प्रकाशित करण्यापूर्वी चौकोनी कंसातील माहिती बदला आणि अधिकृत संपर्क तपशील वापरा.</p>
+      </section>
+    </main>
+    <footer><strong>डिजिटल इलेक्ट्रॉनिक्स | बी.एस्सी. प्रथम वर्ष</strong><br>इलेक्ट्रॉनिक्स विभाग · विवेकानंद महाविद्यालय, कोल्हापूर (स्वायत्त)<br><span class="small" style="color:#c9d9e8">आजचे शिक्षण, उद्याची निर्मिती.</span></footer>
+  </div>
+  <script>
+    const englishBtn = document.getElementById('englishBtn');
+    const marathiBtn = document.getElementById('marathiBtn');
+    const englishContent = document.getElementById('englishContent');
+    const marathiContent = document.getElementById('marathiContent');
+    function setLanguage(language) {
+      const marathi = language === 'mr';
+      englishContent.hidden = marathi;
+      marathiContent.hidden = !marathi;
+      englishBtn.setAttribute('aria-pressed', String(!marathi));
+      marathiBtn.setAttribute('aria-pressed', String(marathi));
+      document.documentElement.lang = marathi ? 'mr' : 'en';
+      document.title = marathi ? 'डिजिटल इलेक्ट्रॉनिक्स | बी.एस्सी. प्रथम वर्ष' : 'Digital Electronics | B.Sc. I';
+      window.scrollTo({top: 0, behavior: 'smooth'});
+    }
+    englishBtn.addEventListener('click', () => setLanguage('en'));
+    marathiBtn.addEventListener('click', () => setLanguage('mr'));
+  </script>
+
+</body>
+</html>
